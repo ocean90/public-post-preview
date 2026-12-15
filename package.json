@@ -21,7 +21,7 @@
     "@wearerequired/eslint-config": "7.0.0",
     "@wordpress/env": "12.0.0",
     "@wordpress/eslint-plugin": "25.10.0",
-    "@wordpress/scripts": "37.0.0",
+    "@wordpress/scripts": "37.3.0",
     "prettier": "npm:wp-prettier@3.9.6"
   },
   "scripts": {
