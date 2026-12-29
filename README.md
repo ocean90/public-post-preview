@@ -4,6 +4,16 @@ WordPress plugin to share a link to anonymous users to preview a draft of a post
 
 Have you ever been writing a post with the help of someone who does not have access to your blog and needed to give them the ability to preview it before publishing? This plugin takes care of that by creating preview links that you can share. Each link expires after a while, and you can revoke it at any time.
 
+**Features**
+
+* Create several preview links per post, for example one per reviewer, and give each a label.
+* Extend or revoke each link on its own, or revoke all links at once.
+* See when each link was last opened, without storing IP addresses.
+* Visitors get a notice when the draft they are viewing was updated or published.
+* Works in the block editor and the classic editor, for all public post types.
+* Find all posts with active preview links in the post list.
+* Manage links through the REST API or the Abilities API.
+
 [<kbd> <br> Preview stable version in WordPress Playground <br> </kbd>](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/ocean90/public-post-preview/refs/heads/master/.wordpress-org/blueprints/blueprint.json)
 
 [<kbd> <br> Preview development version in WordPress Playground <br> </kbd>](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/ocean90/public-post-preview/refs/heads/master/.wordpress-org/blueprints/blueprint-development.json)
@@ -38,7 +48,7 @@ To upload the plugin through WordPress, instead of FTP:
 * In the block editor, click "Create link" next to "Preview link" in the post summary. In the classic editor, click "Create link" next to "Public preview" in the "Publish" box.
 * Copy the new link right away and share it. The full link is shown only once, since the plugin stores only a hash of it.
 * Create more links if you like, for example one per reviewer. You can give each link a label, extend it, or revoke it.
-* A link stops working when it expires, when you revoke it, or when the post is published.
+* A link stops working when it expires or when you revoke it. Once the post is published, the link leads to the published post.
 
 ## Frequently Asked Questions
 
@@ -80,6 +90,10 @@ Up to 20 active links. Expired and revoked links don't count. You can change the
 **Can I see whether someone opened a link?**
 
 Yes. The editor shows when each link was last opened. The plugin doesn't store IP addresses, and visits by users who can edit the post don't count.
+
+**Do visitors see changes I make to the draft?**
+
+Yes, a preview shows the last saved version. If the preview is open while you save, a notice offers to reload the page. When you publish the post, it links to the published post. You can turn the notice off with the filter `ppp_poll_for_updates`.
 
 **Can I manage preview links from code or with an AI agent?**
 
