@@ -114,7 +114,7 @@ export default function PreviewLinkRow() {
 
 	return (
 		<PluginPostStatusInfo>
-			<HStack className="editor-post-panel__row" ref={ setAnchor }>
+			<HStack className="editor-post-panel__row public-post-preview__row" ref={ setAnchor }>
 				<div className="editor-post-panel__row-label">
 					{ __( 'Preview link', 'public-post-preview' ) }
 				</div>
