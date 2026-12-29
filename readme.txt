@@ -1,7 +1,7 @@
 === Public Post Preview ===
 Contributors: ocean90
 Tags: public, preview, posts, anonymous, drafts
-Stable tag: 3.1.2
+Stable tag: 4.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,6 +12,16 @@ Allow anonymous users to preview a draft of a post before it is published.
 Share a link to anonymous users to preview a draft of a post (or any other public post type) before it is published.
 
 Have you ever been writing a post with the help of someone who does not have access to your site and needed to give them the ability to preview it before publishing? This plugin takes care of that by creating preview links that you can share. Each link expires after a while, and you can revoke it at any time.
+
+**Features**
+
+* Create several preview links per post, for example one per reviewer, and give each a label.
+* Extend or revoke each link on its own, or revoke all links at once.
+* See when each link was last opened, without storing IP addresses.
+* Visitors get a notice when the draft they are viewing was updated or published.
+* Works in the block editor and the classic editor, for all public post types.
+* Find all posts with active preview links in the post list.
+* Manage links through the REST API or the Abilities API.
 
 *Previously this plugin was maintained by [Matt Martz](http://profiles.wordpress.org/sivel/) and was an idea of [Jonathan Dingman](http://profiles.wordpress.org/jdingman/). Photo by [Annelies Geneyn](https://unsplash.com/photos/opened-book-on-grass-during-daytime-bhBONc07WsI).*
 
@@ -46,7 +56,7 @@ To upload the plugin through WordPress, instead of FTP:
 * In the block editor, click "Create link" next to "Preview link" in the post summary. In the classic editor, click "Create link" next to "Public preview" in the "Publish" box.
 * Copy the new link right away and share it. The full link is shown only once, since the plugin stores only a hash of it.
 * Create more links if you like, for example one per reviewer. You can give each link a label, extend it, or revoke it.
-* A link stops working when it expires, when you revoke it, or when the post is published.
+* A link stops working when it expires or when you revoke it. Once the post is published, the link leads to the published post.
 
 == Frequently Asked Questions ==
 
@@ -87,6 +97,10 @@ Up to 20 active links. Expired and revoked links don't count. You can change the
 
 Yes. The editor shows when each link was last opened. The plugin doesn't store IP addresses, and visits by users who can edit the post don't count.
 
+**Do visitors see changes I make to the draft?**
+
+Yes, a preview shows the last saved version. If the preview is open while you save, a notice offers to reload the page. When you publish the post, it links to the published post. You can turn the notice off with the filter `ppp_poll_for_updates`.
+
 **Can I manage preview links from code or with an AI agent?**
 
 Yes. The REST API offers the routes `/public-post-preview/v1/posts/<id>/links` and `/public-post-preview/v1/posts/<id>/links/<link_id>`. The same operations are available as abilities of the Abilities API in the category `public-post-preview`, which the MCP Adapter can offer to AI agents. Both apply the same permission checks as the editor.
@@ -102,9 +116,9 @@ Preview links from earlier versions stop working. Create new links for the draft
 
 == Changelog ==
 
-= 4.0.0: =
+= 4.0.0 (2026-12-29): =
 * Requires WordPress 6.9.
-* Compatibility with WordPress 7.1.
+* Compatibility with WordPress 7.2.
 * Replace the single preview link per post with separate links that can each be labeled, extended and revoked. Links are stored as hashes and expire after at most one year.
 * Limit each post to 20 active preview links. Change the limit with the `ppp_max_links_per_post` filter.
 * Show when each link was last opened, without storing IP addresses.

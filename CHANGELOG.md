@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 4.0.0 (2026-12-29)
 * Requires WordPress 6.9.
-* Compatibility with WordPress 7.1.
+* Compatibility with WordPress 7.2.
 * Replace the single preview link per post with separate links that can each be labeled, extended and revoked. Links are stored as hashes and expire after at most one year.
 * Limit each post to 20 active preview links. Change the limit with the `ppp_max_links_per_post` filter.
 * Show when each link was last opened, without storing IP addresses.
