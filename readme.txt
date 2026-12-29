@@ -1,7 +1,7 @@
 === Public Post Preview ===
 Contributors: ocean90
 Tags: public, preview, posts, anonymous, drafts
-Stable tag: 3.1.2
+Stable tag: 4.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -100,9 +100,9 @@ Preview links from earlier versions stop working. Create new links for the draft
 
 == Changelog ==
 
-= 4.0.0: =
+= 4.0.0 (2026-12-29): =
 * Requires WordPress 6.9.
-* Compatibility with WordPress 7.1.
+* Compatibility with WordPress 7.2.
 * Replace the single preview link per post with separate links that can each be labeled, extended and revoked. Links are stored as hashes and expire after at most one year.
 * Limit each post to 20 active preview links. Change the limit with the `ppp_max_links_per_post` filter.
 * Show when each link was last opened, without storing IP addresses.
