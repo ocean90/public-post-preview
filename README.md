@@ -9,7 +9,7 @@ Have you ever been writing a post with the help of someone who does not have acc
 [<kbd> <br> Preview development version in WordPress Playground <br> </kbd>](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/ocean90/public-post-preview/refs/heads/master/.wordpress-org/blueprints/blueprint-development.json)
 
 <p align="center">
-<img src=".wordpress-org/screenshot-1.png" alt="" width="400">
+<img src=".wordpress-org/screenshot-1.png" alt="Preview links of a draft in the block editor" width="700">
 </p>
 
 *This plugin was previously maintained by [Matt Martz](http://profiles.wordpress.org/sivel/) and was an idea of [Jonathan Dingman](http://profiles.wordpress.org/jdingman/).*
