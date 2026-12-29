@@ -36,8 +36,10 @@ To upload the plugin through WordPress, instead of FTP:
 
 == Screenshots ==
 
-1. Block editor
-2. Classic editor
+1. All preview links of a draft in the block editor, with their expiry and when each was last opened
+2. Create a new link in the block editor and copy it to share
+3. Extend a link that is about to expire in the block editor
+4. The same preview links in the "Publish" box of the classic editor
 
 == Usage ==
 * Save the post as a draft. Preview links are available for any post that is saved but not yet published.
