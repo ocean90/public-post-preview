@@ -1,3 +1,23 @@
+/*
+ * Since WordPress 7.2 the post summary consists of DataForm fields, which look different from
+ * `editor-post-panel__row`. Without such fields, the row already matches its neighbors.
+ */
+.editor-post-summary:has(.dataforms-layouts-panel__field-label) .public-post-preview__row {
+
+	.editor-post-panel__row-label {
+		color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+	}
+
+	.public-post-preview__dropdown {
+		/* Aligns the button text instead of its edge: 12px padding and 1px border. */
+		margin-inline-start: -13px;
+	}
+
+	.public-post-preview__dropdown > .components-button {
+		font-weight: 600;
+	}
+}
+
 .public-post-preview__dropdown {
 	display: block;
 }
