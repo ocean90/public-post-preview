@@ -1,3 +1,7 @@
+<p align="center">
+<img src=".wordpress-org/banner-1544x500.png" alt="" width="772">
+</p>
+
 # Public Post Preview
 
 WordPress plugin to share a link to anonymous users to preview a draft of a post (or any other public post type) before it is published.
